@@ -1,0 +1,15 @@
+
+
+.wp-block-social-links {
+    @media screen and (max-width: breakpoint-max(md)) {
+        justify-content: center !important;
+    }
+}
+
+footer {
+    border-bottom: 8px solid $secondary;
+}
+
+.footer-menu .menu-item a:hover {
+    text-decoration: underline;
+}

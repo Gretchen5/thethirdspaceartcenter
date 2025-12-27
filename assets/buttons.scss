@@ -1,0 +1,12 @@
+.btn-secondary {
+    min-width: 200px;
+}
+
+.btn-secondary-outline {
+    border: 1px solid $secondary;
+    color: #fff;
+    &:hover {
+        background-color: $secondary;
+        color: $primary;
+    }
+}

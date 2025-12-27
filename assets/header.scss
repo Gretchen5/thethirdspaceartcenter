@@ -1,0 +1,37 @@
+.navbar-brand {
+    background: $primary;
+    padding: .5rem 1rem 1rem;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    opacity: 1;
+    border: solid 3px $secondary;
+    border-top: 0;
+    border-radius: 0 0 16px 16px;
+    img {
+        height: 120px;
+        max-height: 120px;
+        width: auto;
+        max-width: 200px; // Or whatever your logo’s typical size is
+        display: block;
+    }
+}
+
+.min-width-button {
+    min-width: 150px;
+}
+
+.navbar {
+    border-bottom: 8px solid $secondary;
+}
+
+
+.offcanvas {
+    background: white;
+    width: 150px;
+    @media screen and (max-width: 768px) {
+        max-width: 60vw;
+        border-right: 3px solid $secondary !important;  
+    }
+    
+  }

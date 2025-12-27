@@ -1,0 +1,21 @@
+.component--masthead {
+    .background-image {
+        overflow: hidden;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+}
+
+.overlay-dark-blue-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to right,
+      rgba(10, 20, 60, 0.85) 0%,    // dark navy left
+      rgba(10, 20, 60, 0.85) 50%,   // stay dark until 50%
+      rgba(10, 20, 60, 0.1) 100%    // fade to transparent blue by right edge
+    );
+    pointer-events: none;
+    z-index: 1;
+  }
